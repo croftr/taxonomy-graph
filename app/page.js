@@ -33,6 +33,11 @@ export default function Home() {
       <p style={{ color: '#8b949e', marginTop: 0 }}>
         Trace an organism from its species up to its cellular domain.
       </p>
+      <p style={{ marginTop: '0.5rem' }}>
+        <a href="/graph" style={{ color: '#58a6ff' }}>
+          → Open the interactive graph view
+        </a>
+      </p>
 
       <form onSubmit={fetchLineage} style={{ display: 'flex', gap: 8, margin: '1.5rem 0' }}>
         <input
